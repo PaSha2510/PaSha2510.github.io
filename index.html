@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shuaib Pasha — Software Developer, Computer Vision &amp; AI</title>
+  <meta
+    name="description"
+    content="Portfolio of Shuaib Pasha, a BCA student in Bengaluru focused on software development, computer vision (YOLOv8, ByteTrack, OpenCV), web applications, and data/AI."
+  />
+  <meta name="author" content="Shuaib Pasha" />
+  <meta property="og:title" content="Shuaib Pasha — Portfolio" />
+  <meta
+    property="og:description"
+    content="BCA student in Bengaluru building computer vision systems and web applications. Open to internships and entry-level opportunities."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <canvas id="portfolioCanvas" class="portfolio-background" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Shuaib Pasha Home">
+        <span class="brand-mark" aria-hidden="true">SP</span>
+        <span class="brand-text">Shuaib Pasha</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn cmd-trigger"
+          id="openCmd"
+          aria-label="Open quick command palette"
+          title="Quick jump (Ctrl+K)"
+        >
+          <span class="cmd-label">Jump</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Toggle light and dark theme"
+          title="Toggle theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobileMenuToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav class="container mobile-nav" aria-label="Mobile navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero">
+      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <header class="print-header">
+        <h1>Shuaib Pasha</h1>
+        <p class="print-role">Software Developer · Computer Vision · Data / AI</p>
+        <p class="print-contact">
+          Bengaluru, India · shuaibpasha3010@gmail.com · github.com/PaSha2510
+        </p>
+        <p class="print-summary">
+          BCA student focused on practical software development, real-time computer vision,
+          full-stack web applications, and data/AI.
+        </p>
+      </header>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Open to Internships &amp; Entry-Level Roles
+          </div>
+
+          <h1 class="hero-title reveal">
+            Building practical software &amp;
+            <span class="text-accent">computer vision</span> systems.
+          </h1>
+
+          <p class="hero-subtitle reveal">
+            I’m <strong>Shuaib Pasha</strong>, a BCA student in Bengaluru, India focused on
+            software development, real-time object tracking, web applications, and data/AI.
+          </p>
+
+          <div class="hero-cta reveal">
+            <a href="#projects" class="btn btn-primary">
+              View Projects
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="https://github.com/PaSha2510" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              GitHub Profile
+            </a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+          </div>
+
+          <dl class="hero-meta reveal">
+            <div>
+              <dt>Location</dt>
+              <dd>Bengaluru, India</dd>
+            </div>
+            <div>
+              <dt>Degree</dt>
+              <dd>BCA (2024 – 2027)</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Software · CV · Data/AI</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-card reveal" aria-label="Developer overview">
+          <div class="reticle-frame digital-id-card">
+            <div class="id-card-top mono">
+              <span>SHUAIB / DIGITAL ID</span>
+              <span class="id-card-status">VERIFIED</span>
+            </div>
+
+            <div class="id-card-hero">
+              <img src="assets/suit.png" alt="Shuaib Pasha in a suit" />
+              <span class="id-card-grid" aria-hidden="true"></span>
+              <span class="id-card-scan" aria-hidden="true"></span>
+              <span class="id-card-chip mono">SP-01</span>
+              <div class="id-card-overlay">
+                <p class="id-card-label mono">PROFILE HOLDER</p>
+                <h2>Shuaib Pasha</h2>
+                <p>Software Developer · Computer Vision · AI</p>
+              </div>
+            </div>
+
+            <div class="id-card-details">
+              <dl>
+                <div>
+                  <dt class="mono">ID</dt>
+                  <dd>BCA-2027-SP</dd>
+                </div>
+                <div>
+                  <dt class="mono">LOCATION</dt>
+                  <dd>Bengaluru, India</dd>
+                </div>
+                <div>
+                  <dt class="mono">STATUS</dt>
+                  <dd><span class="id-card-pulse" aria-hidden="true"></span>Open to opportunities</dd>
+                </div>
+              </dl>
+
+              <div class="id-card-skills mono" aria-label="Core skills">
+                <span>PYTHON</span>
+                <span>CV / AI</span>
+                <span>JAVASCRIPT</span>
+              </div>
+            </div>
+
+            <div class="id-card-footer mono">
+              <span>AUTH: SP-2027</span>
+              <span>SCAN / VIEW PROFILE</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Bento Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow mono">01 / ABOUT</p>
+          <h2>Curious builder grounded in real-world execution</h2>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-span-2 reveal">
+            <h3>Summary</h3>
+            <p>
+              I am a Bachelor of Computer Applications (BCA) student at Dr. Manmohan Singh
+              Bengaluru City University with strong interests in software development, computer
+              vision, and data/AI. Through academic projects, I have built hands-on systems for
+              real-time object detection, multi-object tracking, and database-backed web
+              applications.
+            </p>
+            <p>
+              Alongside my degree, working part-time as a cashier at DMart has sharpened my
+              accuracy under pressure, customer communication, teamwork, and time-management
+              skills — habits I bring directly into software projects and collaborative teams.
+            </p>
+          </article>
+
+          <article class="bento-card reveal">
+            <h3>Career Interests</h3>
+            <ul class="clean-list">
+              <li>
+                <span class="list-dot" aria-hidden="true"></span>
+                Software Development
+              </li>
+              <li>
+                <span class="list-dot" aria-hidden="true"></span>
+                Computer Vision
+              </li>
+              <li>
+                <span class="list-dot" aria-hidden="true"></span>
+                Artificial Intelligence
+              </li>
+              <li>
+                <span class="list-dot" aria-hidden="true"></span>
+                Data / AI
+              </li>
+            </ul>
+          </article>
+
+          <article class="bento-card reveal">
+            <h3>Academic Consistency</h3>
+            <div class="stat-row">
+              <div class="stat">
+                <span class="stat-value">92.67%</span>
+                <span class="stat-label">PU · Commerce / CEBA</span>
+              </div>
+              <div class="stat">
+                <span class="stat-value">93.76%</span>
+                <span class="stat-label">SSLC · High School</span>
+              </div>
+            </div>
+            <p class="small muted">Currently pursuing BCA (2024 – 2027) in Bengaluru.</p>
+          </article>
+
+          <article class="bento-card bento-span-2 reveal">
+            <h3>Languages Spoken</h3>
+            <div class="language-pills">
+              <span class="lang-pill">English</span>
+              <span class="lang-pill">Hindi</span>
+              <span class="lang-pill">Urdu</span>
+              <span class="lang-pill">Kannada</span>
+              <span class="lang-pill">Tamil</span>
+            </div>
+            <p class="small muted" style="margin-top: 0.75rem;">
+              Multilingual communication helps me collaborate smoothly with diverse teams and assist
+              customers clearly across fast-paced environments.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow mono">02 / PROJECTS</p>
+          <h2>Featured Technical Projects</h2>
+          <p class="section-desc">
+            Hands-on academic projects spanning real-time computer vision pipelines and
+            full-stack location-based web workflows.
+          </p>
+        </div>
+
+        <div class="projects-stack">
+          <!-- Project 1: Smart Footfall Counter -->
+          <article class="project-card reveal" data-project="footfall">
+            <div class="project-info">
+              <div class="project-meta mono">
+                <span class="project-badge">Computer Vision</span>
+                <span>Featured · 01</span>
+              </div>
+              <h3>Smart Footfall Counter &amp; Restricted Zone Monitor</h3>
+              <p class="project-summary">
+                A computer vision project for real-time object detection, multi-object tracking,
+                bidirectional footfall counting, and polygon-based restricted-zone monitoring.
+              </p>
+
+              <div class="project-metrics" aria-label="Smart Footfall Monitor measured results">
+                <div>
+                  <strong>100%</strong>
+                  <span>Tripwire accuracy</span>
+                </div>
+                <div>
+                  <strong>23.6 ms</strong>
+                  <span>Alert latency</span>
+                </div>
+                <div>
+                  <strong>18–25 FPS</strong>
+                  <span>Frame rate</span>
+                </div>
+              </div>
+
+              <ul class="project-highlights">
+                <li>Combined <strong>YOLOv8</strong> and <strong>ByteTrack</strong> to detect and persist unique object IDs across video frames.</li>
+                <li>Implemented bidirectional tripwire counting to distinguish entry and exit flow accurately.</li>
+                <li>Built polygon-based restricted-zone detection with live visual monitoring and intrusion alerts.</li>
+                <li>Added structured <strong>CSV-based event logging</strong> for downstream review and audit trails.</li>
+              </ul>
+
+              <div class="tech-list" aria-label="Technologies used">
+                <span>Python</span>
+                <span>YOLOv8</span>
+                <span>ByteTrack</span>
+                <span>OpenCV</span>
+                <span>CSV</span>
+              </div>
+
+              <div class="project-actions">
+                <a
+                  href="https://github.com/PaSha2510/smart_footfall_monitor"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  View on GitHub
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  data-open-modal="footfall"
+                >
+                  Architecture Details
+                </button>
+              </div>
+            </div>
+
+            <!-- Interactive Conceptual Preview -->
+            <div class="project-preview" aria-label="Interactive logic preview of Smart Footfall Counter">
+              <div class="video-preview">
+                <video
+                  id="footfallPreview"
+                  src="assets/smart-h264.mp4"
+                  muted
+                  loop
+                  autoplay
+                  playsinline
+                  preload="metadata"
+                  aria-label="Smart Footfall Monitor demonstration video"
+                ></video>
+                <div class="video-preview-overlay">
+                  <span class="mono">30 SEC · LIVE DEMO</span>
+                  <button type="button" class="video-preview-button" data-open-demo="footfall">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                      <path d="M8 5v14l11-7z"></path>
+                    </svg>
+                    Watch full demo
+                  </button>
+                </div>
+              </div>
+              <div class="preview-header mono">
+                <span>INTERACTIVE LOGIC PREVIEW</span>
+                <span id="zoneAlertBadge" class="alert-pill ok">ZONE CLEAR</span>
+              </div>
+              <div class="cv-stage" id="cvStage">
+                <svg viewBox="0 0 360 210" class="cv-svg" role="img" aria-label="Diagram of tripwire counting and restricted polygon zone">
+                  <!-- Subtle grid -->
+                  <defs>
+                    <pattern id="cvGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+                      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="currentColor" stroke-opacity="0.08" stroke-width="1"></path>
+                    </pattern>
+                  </defs>
+                  <rect width="360" height="210" fill="url(#cvGrid)"></rect>
+
+                  <!-- Tripwire -->
+                  <line x1="20" y1="108" x2="210" y2="108" class="tripwire" stroke-dasharray="6 4"></line>
+                  <text x="26" y="100" class="svg-label">TRIPWIRE (IN / OUT)</text>
+
+                  <!-- Restricted Zone Polygon -->
+                  <polygon
+                    id="restrictedPoly"
+                    points="228,34 342,46 334,174 218,162"
+                    class="restricted-poly"
+                  ></polygon>
+                  <text x="234" y="26" class="svg-label alert-text">RESTRICTED ZONE</text>
+
+                  <!-- Animated Tracked Dot -->
+                  <g id="trackedObject" transform="translate(80, 42)">
+                    <rect x="-16" y="-18" width="32" height="36" rx="4" class="bbox"></rect>
+                    <rect x="-16" y="-30" width="36" height="12" rx="2" class="bbox-tag"></rect>
+                    <text x="-12" y="-21" class="bbox-text" id="trackedLabel">ID #1</text>
+                    <circle r="5" class="bbox-dot"></circle>
+                  </g>
+                </svg>
+              </div>
+              <div class="preview-stats mono">
+                <div>IN: <strong id="countIn">0</strong></div>
+                <div>OUT: <strong id="countOut">0</strong></div>
+                <div>ALERTS: <strong id="countAlerts">0</strong></div>
+              </div>
+              <div class="preview-controls">
+                <button type="button" class="mini-btn" id="simIn">Simulate IN</button>
+                <button type="button" class="mini-btn" id="simOut">Simulate OUT</button>
+                <button type="button" class="mini-btn mini-btn-warn" id="simIntrusion">Trigger Zone</button>
+              </div>
+              <pre class="csv-log mono" id="csvLog" aria-live="polite">timestamp,event,track_id,zone
+-- ready to simulate event logging --</pre>
+            </div>
+          </article>
+
+          <!-- Project 2: EVRAS -->
+          <article class="project-card reveal" data-project="evras">
+            <div class="project-info">
+              <div class="project-meta mono">
+                <span class="project-badge badge-amber">Full-Stack Web</span>
+                <span>Featured · 02</span>
+              </div>
+              <h3>EVRAS — Emergency Vehicle Repair Assistance System</h3>
+              <p class="project-summary">
+                A location-based web application concept connecting stranded vehicle owners with
+                nearby garages for fast emergency breakdown assistance.
+              </p>
+
+              <ul class="project-highlights">
+                <li>Built user and garage <strong>registration, login</strong>, and role-based request management workflows.</li>
+                <li>Implemented <strong>location-based garage discovery</strong> and distance-based garage matching.</li>
+                <li>Created structured status transitions for garages to <strong>accept, reject, or complete</strong> service requests.</li>
+                <li>Backed by a relational <strong>MySQL</strong> database served through PHP and XAMPP.</li>
+              </ul>
+
+              <div class="tech-list" aria-label="Technologies used">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>XAMPP</span>
+              </div>
+
+              <div class="project-actions">
+                <a
+                  href="https://github.com/PaSha2510/emergency_vehicle_repair"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                >
+                  View on GitHub
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-secondary btn-sm"
+                  data-open-modal="evras"
+                >
+                  Workflow Details
+                </button>
+              </div>
+            </div>
+
+            <!-- Interactive Workflow Preview -->
+            <div class="project-preview" aria-label="Interactive workflow preview of EVRAS">
+              <div class="preview-header mono">
+                <span>INTERACTIVE WORKFLOW PREVIEW</span>
+                <span id="evrasStatusPill" class="alert-pill ok">REQUESTED</span>
+              </div>
+
+              <div class="workflow-steps" role="list">
+                <div class="wf-step active" data-step="0" role="listitem">
+                  <span class="wf-num mono">01</span>
+                  <div>
+                    <strong>Breakdown Request</strong>
+                    <span class="small muted">Vehicle owner shares location &amp; issue</span>
+                  </div>
+                </div>
+                <div class="wf-step" data-step="1" role="listitem">
+                  <span class="wf-num mono">02</span>
+                  <div>
+                    <strong>Distance-Based Match</strong>
+                    <span class="small muted">Nearby registered garages ranked</span>
+                  </div>
+                </div>
+                <div class="wf-step" data-step="2" role="listitem">
+                  <span class="wf-num mono">03</span>
+                  <div>
+                    <strong>Garage Decision</strong>
+                    <span class="small muted" id="wfDecisionText">Garage can accept or reject request</span>
+                  </div>
+                </div>
+                <div class="wf-step" data-step="3" role="listitem">
+                  <span class="wf-num mono">04</span>
+                  <div>
+                    <strong>Service Completed</strong>
+                    <span class="small muted">Status logged in MySQL database</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="preview-controls">
+                <button type="button" class="mini-btn" id="evrasMatch">Find Nearby</button>
+                <button type="button" class="mini-btn" id="evrasAccept">Accept</button>
+                <button type="button" class="mini-btn mini-btn-warn" id="evrasReject">Reject</button>
+                <button type="button" class="mini-btn" id="evrasComplete">Complete</button>
+              </div>
+              <p class="preview-note mono muted" id="evrasNote" aria-live="polite">
+                Click a stage above to trace the request lifecycle.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow mono">03 / TECHNICAL SKILLS</p>
+          <h2>Tools &amp; Stack</h2>
+          <p class="section-desc">
+            Filter by domain to see where each technology is used across my projects.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-btn" data-filter="programming" role="tab" aria-selected="false">Programming</button>
+          <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web</button>
+          <button type="button" class="filter-btn" data-filter="database" role="tab" aria-selected="false">Database</button>
+          <button type="button" class="filter-btn" data-filter="cv" role="tab" aria-selected="false">Computer Vision</button>
+          <button type="button" class="filter-btn" data-filter="tools" role="tab" aria-selected="false">Tools</button>
+        </div>
+
+        <div class="skills-grid reveal" id="skillsGrid">
+          <div class="skill-card" data-category="programming">
+            <span class="skill-cat mono">Programming</span>
+            <h3>Python</h3>
+            <p>Core language for computer vision pipelines, tracking logic, and CSV event logging.</p>
+          </div>
+          <div class="skill-card" data-category="programming">
+            <span class="skill-cat mono">Programming</span>
+            <h3>JavaScript</h3>
+            <p>Client-side interactivity, dynamic workflows, and browser-side form logic.</p>
+          </div>
+          <div class="skill-card" data-category="programming">
+            <span class="skill-cat mono">Programming</span>
+            <h3>PHP</h3>
+            <p>Server-side request handling, authentication, and garage matching workflows.</p>
+          </div>
+          <div class="skill-card" data-category="web">
+            <span class="skill-cat mono">Web</span>
+            <h3>HTML5</h3>
+            <p>Semantic, accessible page structure for web applications and forms.</p>
+          </div>
+          <div class="skill-card" data-category="web">
+            <span class="skill-cat mono">Web</span>
+            <h3>CSS3</h3>
+            <p>Responsive layouts, clean typography, and adaptable dark/light interfaces.</p>
+          </div>
+          <div class="skill-card" data-category="database">
+            <span class="skill-cat mono">Database</span>
+            <h3>MySQL</h3>
+            <p>Relational data modeling for users, garages, and service request lifecycles.</p>
+          </div>
+          <div class="skill-card" data-category="cv">
+            <span class="skill-cat mono">Computer Vision</span>
+            <h3>OpenCV</h3>
+            <p>Frame processing, drawing overlays, tripwire geometry, and live visual monitoring.</p>
+          </div>
+          <div class="skill-card" data-category="cv">
+            <span class="skill-cat mono">Computer Vision</span>
+            <h3>YOLOv8</h3>
+            <p>Real-time object detection powering footfall and restricted-zone monitoring.</p>
+          </div>
+          <div class="skill-card" data-category="cv">
+            <span class="skill-cat mono">Computer Vision</span>
+            <h3>ByteTrack</h3>
+            <p>Multi-object tracking for consistent ID assignment across consecutive frames.</p>
+          </div>
+          <div class="skill-card" data-category="tools">
+            <span class="skill-cat mono">Tools</span>
+            <h3>Git &amp; GitHub</h3>
+            <p>Version control, project collaboration, and code hosting at @PaSha2510.</p>
+          </div>
+          <div class="skill-card" data-category="tools">
+            <span class="skill-cat mono">Tools</span>
+            <h3>XAMPP</h3>
+            <p>Local Apache + PHP + MySQL stack for developing and testing EVRAS.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="journey" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow mono">04 / JOURNEY</p>
+          <h2>Experience &amp; Education</h2>
+        </div>
+
+        <div class="journey-grid">
+          <div class="timeline-col reveal">
+            <h3 class="col-title">Work Experience</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-meta mono">2024 – 2026 · Part-time</div>
+                <h4>Cashier at DMart</h4>
+                <p class="muted small">Bengaluru, India</p>
+                <ul class="timeline-list">
+                  <li>Handled customer billing and cash transactions accurately in a fast-paced retail environment.</li>
+                  <li>Assisted customers with billing queries and delivered courteous service.</li>
+                  <li>Managed checkout operations while maintaining accuracy and efficiency.</li>
+                  <li>Strengthened communication, teamwork, and time-management skills.</li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+
+          <div class="timeline-col reveal">
+            <h3 class="col-title">Education</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-meta mono">2024 – 2027 · Pursuing</div>
+                <h4>Bachelor of Computer Applications (BCA)</h4>
+                <p class="muted small">Dr. Manmohan Singh Bengaluru City University · Bengaluru, India</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-meta mono">2022 – 2024 · 92.67%</div>
+                <h4>Pre-University Course (PU), Commerce / CEBA</h4>
+                <p class="muted small">SSMRV PU College (KSEAB) · Bengaluru, India</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot" aria-hidden="true"></span>
+                <div class="timeline-meta mono">2021 · 93.76%</div>
+                <h4>Secondary School Leaving Certificate (SSLC)</h4>
+                <p class="muted small">Hombegowda Boys Highschool · Bengaluru, India</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-left">
+            <p class="eyebrow mono">05 / CONTACT</p>
+            <h2>Let’s connect for internships &amp; entry-level roles.</h2>
+            <p class="muted">
+              Based in Bengaluru, India and ready to contribute to software development,
+              computer vision, and data/AI projects.
+            </p>
+
+            <div class="contact-links">
+              
+
+              <a
+                href="https://github.com/PaSha2510"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-row"
+              >
+                <span class="mono muted"></span>
+                <strong>GITHUB</strong>
+                <span class="copy-hint mono">Open ↗</span>
+              </a>
+
+              <a
+                href="mailto:shuaibpasha3010@gmail.com"
+                class="contact-row"
+              >
+                <span class="mono muted"></span>
+                <strong>shuaibpasha3010@gmail.com</strong>
+                <span class="copy-hint mono">Email ↗</span>
+              </a>
+
+              <a
+                href="https://linkedin.com/in/shuaib-pasha-b39678284"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-row"
+              >
+                <span class="mono muted"></span>
+                <strong>LINKEDIN</strong>
+                <span class="copy-hint mono">open ↗</span>
+              </a>
+
+             
+            </div>
+
+            <div class="contact-cv-cta">
+              <a
+                href="Shuaib_Pasha_CV.pdf"
+                download="Shuaib_Pasha_CV.pdf"
+                class="btn btn-primary btn-sm"
+              >
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                Download CV
+              </a>
+              <a
+                href="Shuaib_Pasha_CV.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm"
+              >
+                Preview CV ↗
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <h3>Quick Message</h3>
+            <p class="small muted">Drafts an email directly in your default mail client.</p>
+            <label>
+              <span>Your Name</span>
+              <input type="text" name="name" placeholder="Hiring Manager / Recruiter" required />
+            </label>
+            <label>
+              <span>Your Email</span>
+              <input type="email" name="email" placeholder="you@company.com" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="4" placeholder="Hi Shuaib, I'd love to discuss an internship opportunity..." required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary">Prepare Email</button>
+            <p class="form-status small" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="small muted">© <span id="year">2026</span> Shuaib Pasha · Bengaluru, India</p>
+      <div class="footer-links small">
+        <a href="#top">Back to top ↑</a>
+        <a href="https://github.com/PaSha2510" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a
+          href="print-view.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="link-btn"
+          id="printResumeBtn"
+        >Open Print View PDF</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <span class="mono modal-eyebrow" id="modalTag">PROJECT</span>
+        <button type="button" class="icon-btn" id="closeModal" aria-label="Close modal">✕</button>
+      </div>
+      <h3 id="modalTitle">Project Title</h3>
+      <p id="modalSummary" class="muted"></p>
+      <div class="modal-section">
+        <h4>Key Highlights</h4>
+        <ul id="modalBullets"></ul>
+      </div>
+      <div class="modal-section">
+        <h4>Tech Stack</h4>
+        <div class="tech-list" id="modalStack"></div>
+      </div>
+      <div class="modal-actions">
+        <a id="modalGithub" href="https://github.com/PaSha2510" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          Open Project Repository ↗
+        </a>
+        <button type="button" class="btn btn-secondary" id="closeModalBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full Demo Modal -->
+  <div class="modal-backdrop" id="demoModal" hidden role="dialog" aria-modal="true" aria-labelledby="demoModalTitle">
+    <div class="modal-panel demo-modal-panel">
+      <div class="demo-modal-head">
+        <div>
+          <span class="mono modal-eyebrow">SMART FOOTFALL MONITOR</span>
+          <h3 id="demoModalTitle">Full Project Demonstration</h3>
+        </div>
+        <button type="button" class="icon-btn" id="closeDemoModal" aria-label="Close demo">✕</button>
+      </div>
+      <video
+        id="demoVideo"
+        src="assets/smart-h264.mp4"
+        controls
+        playsinline
+        preload="metadata"
+        aria-label="Full Smart Footfall Monitor demonstration"
+      ></video>
+      <div class="demo-modal-meta mono">
+        <span>1920 × 1080</span>
+        <span>30 FPS</span>
+        <span>30 SEC</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Command Palette -->
+  <div class="modal-backdrop" id="cmdModal" hidden role="dialog" aria-modal="true" aria-label="Quick navigation command palette">
+    <div class="cmd-panel">
+      <input
+        type="text"
+        id="cmdInput"
+        class="cmd-input"
+        placeholder="Jump to a section, toggle theme, or copy phone..."
+        autocomplete="off"
+      />
+      <ul class="cmd-list" id="cmdList" role="listbox"></ul>
+      <div class="cmd-footer mono small muted">
+        <span>↑↓ Navigate</span>
+        <span>Enter Select</span>
+        <span>Esc Close</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
