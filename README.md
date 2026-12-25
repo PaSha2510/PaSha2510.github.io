@@ -6,7 +6,7 @@ A fast, responsive, zero-dependency portfolio website built with pure HTML, CSS,
 - `index.html` — Semantic page structure, resume content, interactive previews, modals, and command palette.
 - `styles.css` — Dark/light themes, responsive grid layout, subtle computer-vision motifs, and print styling.
 - `script.js` — Hero tracking-frame canvas, interactive project logic previews, skill filtering, modals, copy-to-clipboard phone, and `Ctrl+K` quick jump palette.
-- `Shuaib_Pasha_CV.pdf` — Your uploaded CV linked from the Contact section download/preview buttons and `Ctrl+K` palette.
+- `Shuaib_Pasha_CV.pdf` — Updated A4 CV with your profile portrait, portfolio link, skills, projects, education, and experience.
 - `print-view.pdf` — A generated A4 PDF version of the website's print stylesheet, opened directly from the footer's **Open Print View PDF** link.
 
 ## Before Publishing (Update 3 Placeholders)
