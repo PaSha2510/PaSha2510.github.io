@@ -648,7 +648,7 @@
       hint: "Action",
       run: () => {
         const link = document.createElement("a");
-        link.href = "Shuaib_Pasha_CV.pdf";
+        link.href = "Shuaib_Pasha_CV.pdf?v=20261226";
         link.download = "Shuaib_Pasha_CV.pdf";
         document.body.appendChild(link);
         link.click();
